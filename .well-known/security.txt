@@ -1,0 +1,5 @@
+# Found a security problem on an nsalabb.se site? Please tell me.
+Contact: mailto:admin@nsalabb.se
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, sv
+Canonical: https://tools.nsalabb.se/.well-known/security.txt

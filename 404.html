@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("toolbox-theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found &mdash; nsalabb</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0D1117" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="nsalabb tools home">
+      <img class="brand-logo brand-logo-dark" src="/img/brand/nsalabb-lockup-dark.svg" alt="nsalabb" width="129" height="32" />
+      <img class="brand-logo brand-logo-light" src="/img/brand/nsalabb-lockup-light.svg" alt="nsalabb" width="129" height="32" />
+    </a>
+    <nav class="site-nav">
+      <a href="/">Home</a>
+      <a href="/wheel.html">Spin the Wheel</a>
+      <a href="/timer.html">Timer / Stopwatch</a>
+      <a href="/qr.html">QR Code</a>
+      <a href="/shorten.html">Shorten URL</a>
+      <a href="/links.html">Links</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Page not found</h1>
+    <p class="page-subtitle">There's nothing at this address. It may have moved, or the link has a typo.</p>
+    <a class="btn btn-primary" href="/" style="text-decoration: none;">Back to the tools</a>
+  </main>
+
+  <footer class="site-footer">nsalabb &mdash; simple browser tools</footer>
+  <script src="/js/theme.js"></script>
+  <script src="/js/starfield.js"></script>
+  <script src="/js/fullscreen.js"></script>
+</body>
+</html>
